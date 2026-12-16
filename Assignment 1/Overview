@@ -17,10 +17,10 @@
 
 **Example output:**
 
-```
+
 Hello, world!
 What is your name? John
 Nice to meet you, John!
-```
+
 
 **Learning outcome:** Understanding basic C++ program structure, variables, user input, output, syntax errors, and sequential execution.
