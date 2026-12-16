@@ -1,0 +1,26 @@
+## **Assignment 1: Introduction to Programming**
+
+**Overview:** This assignment introduces the fundamentals of C++ programming by creating a simple personalized “Hello, World!” program.
+
+**Objective:** Write a program that asks for the user's name and displays a personalized greeting.
+
+**Key concepts:**
+
+- #include <iostream> — Enables input and output operations.
+- main() — The starting point of the program.
+- cout — Displays information on the screen.
+- cin — Receives input from the user.
+- string — Stores text.
+- endl — Moves the output to a new line.
+- return 0 — Indicates successful program execution.
+- **Compilation and execution** — Understanding how C++ code is translated and executed.
+
+**Example output:**
+
+```
+Hello, world!
+What is your name? John
+Nice to meet you, John!
+```
+
+**Learning outcome:** Understanding basic C++ program structure, variables, user input, output, syntax errors, and sequential execution.
