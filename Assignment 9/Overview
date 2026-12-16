@@ -1,0 +1,3 @@
+**Assignment 9: File Input/Output and Pointers**
+
+This assignment focuses on reading and writing files using `ifstream` and `ofstream`, working with memory addresses and pointers, and fixing common coding errors. It also involves calculating the sum of numbers from a file and swapping array elements using pointers.
